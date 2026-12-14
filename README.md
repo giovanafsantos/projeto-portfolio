@@ -1,4 +1,5 @@
 Portfólio Digital: Giovana Figueiredo
+https://giovanafsantos.github.io/projeto-portfolio/
 
 SOBRE O PROJETO
 
