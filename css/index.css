@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@1..144,1..1000&display=swap');
+
+.merriweather {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.google-sans-flex {
+  font-family: "Google Sans Flex", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "ROND" 0;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+}
+
+body{
+    background-color: white;
+}
+
+header{
+    background-color: beige;
+    padding: 20px;
+    text-align: center;
+}
+
+.mini-logo {
+    height: 50px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 15px gray;
+}
+
+header h1{
+    padding-top: 10px;
+}
+
+h2, h3{
+    padding: 10px;
+    text-align: center;
+    font-family: "Google Sans Flex", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0,
+        "wdth" 100,
+        "ROND" 0;
+}
+
+section{
+    margin-top: 50px;
+}
+
+.section-background-0{
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.section-background-1{
+    background: rgba(247, 247, 209, 0.233);
+}
+
+.text-about{
+    width: 75%;
+    text-align: justify;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 20px;
+}
+
+footer {
+    background-color: beige;
+    color: #555;
+    font-size: 14px;
+    text-align: center;
+    padding: 15px;
+}
+
+.card {
+    width: 100%;
+    background-color: blanchedalmond;
+    border-style: none;
+}
+
+.card-img {
+    width: 100%;
+}
+
+#carouselProjetos {
+    max-width: 700px;
+    margin: 30px auto;
+    background-color: #e9e4dc;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.imagem-carrossel {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 90px;
+}
+
+#carouselProjetos .carousel-caption {
+    color: #333;
+    bottom: 0;
+}
+
+#carouselProjetos .carousel-control-prev-icon,
+#carouselProjetos .carousel-control-next-icon {
+    filter: invert(1);
+}
